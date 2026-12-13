@@ -107,10 +107,3 @@ The analysis identifies statistical associations, not causal relationships.
 ## Acknowledgments
 
 This project was developed as part of the BCG X Data Science Job Simulation on Forage for educational and professional development purposes.
-
-## Author
-
-Asha Osmanova
-
-Computer Engineering Student | Data Science & Machine Learning
-
